@@ -1,0 +1,73 @@
+/* styles/globals.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fdfdfd;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #555;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  color: #000;
+}
+
+.main-content {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* Home page styles */
+.home-container {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.profile-image {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #0070f3;
+}
+
+.stylish-name {
+  margin-top: 1.5rem;
+  font-size: 2.5rem;
+  color: #0070f3;
+  font-weight: bold;
+}
+
+/* Other pages container */
+.page-container {
+  margin-top: 2rem;
+}
+
+.page-container h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.page-container p, .page-container ul {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.page-container ul {
+  list-style: disc inside;
+}
